@@ -7,10 +7,10 @@ A marker to indicate when an issue is due to be closed and needs checking by oth
 Indicates the presence of an actual bug in the site code or a behaviour suggesting a bug
 
 **drupal-issue**
-An issue relating to Drupal core code (or the code in a contributed module?)
+An issue relating to Drupal core or contrib code.
 
 **drupal-ux**
-A problem with the Drupal user experience (which is outside the scope of our project to fix?)
+A problem with the Drupal user experience which is outside the scope of our project to fix.
 
 **duplicate**
 Duplicated issue which should be merged
@@ -28,13 +28,13 @@ Would be nice to have on the project but non-essential
 Poses a question to issue assignee
 
 **story**
-_Don't know what this one is? Is it a label to attach to actual identified user stories?_
+A user story or small feature that can be completed in a sprint.
 
 **theming**
 A theme-related bug or problem which needs to be repaired, fixed or changed
 
 **invalid**
-?
+A issue that is not a valid bug or story.
 
 **wontfix**
-Developer is grumpy and fed-up?
+An issue where the decision is not to fix the problem.
